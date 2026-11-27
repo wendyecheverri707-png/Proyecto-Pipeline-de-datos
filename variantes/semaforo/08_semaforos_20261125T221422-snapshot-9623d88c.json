@@ -1,0 +1,15 @@
+{
+  "reglas_concentracion_pct": {
+    "ALTA": ">=10",
+    "MEDIA": ">=5 y <10",
+    "BAJA": "<5",
+    "SIN DATO": "ubicacion desconocida o total cero"
+  },
+  "reglas_cobertura_pct": {
+    "ALTA": ">=99",
+    "MEDIA": ">=95 y <99",
+    "BAJA": "<95"
+  },
+  "caracter": "Bandas editoriales descriptivas; no umbrales oficiales ni juicio de corrupción",
+  "estado": "PUBLICADO"
+}

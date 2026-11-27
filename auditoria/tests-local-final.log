@@ -1,0 +1,20 @@
+.venv/bin/python -m unittest discover -s tests -v
+test_department (test_core.CoreTests.test_department) ... ok
+test_fingerprint_change (test_core.CoreTests.test_fingerprint_change) ... ok
+test_fingerprint_order (test_core.CoreTests.test_fingerprint_order) ... ok
+test_mapreduce (test_core.CoreTests.test_mapreduce) ... ok
+test_payload_untouched (test_core.CoreTests.test_payload_untouched) ... ok
+test_retry_exhaustion_stops_ingestion (test_core.CoreTests.test_retry_exhaustion_stops_ingestion) ... HTTP GET https://example.test metadatos/conteo
+Reintento de transporte/cuerpo: ChunkedEncodingError 1
+Reintento de transporte/cuerpo: ChunkedEncodingError 2
+Reintento de transporte/cuerpo: ChunkedEncodingError 3
+ok
+test_retry_truncated_http_body (test_core.CoreTests.test_retry_truncated_http_body) ... HTTP GET https://example.test metadatos/conteo
+Reintento de transporte/cuerpo: ChunkedEncodingError 1
+ok
+test_source_version_quarantine_and_types (test_spark_transform.SparkTransformTests.test_source_version_quarantine_and_types) ... skipped 'Ejecutar integración con spark-submit dentro de Docker'
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.120s
+
+OK (skipped=1)

@@ -1,0 +1,41 @@
+{
+  "run_id": "20261125T213628-snapshot-db50f726",
+  "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json",
+  "fuente": "datos.gov.co",
+  "dataset": "jbjy-vk9h",
+  "fecha_ingesta": "2026-11-24T19:49:14.781-05:00",
+  "start_date": "2026-11-01",
+  "watermark_anterior": null,
+  "watermark_nuevo": "2026-11-24",
+  "parametros": {
+    "$where": "fecha_de_firma >= '2026-11-01T00:00:00' AND fecha_de_firma < '2026-11-24T00:00:00' AND ((fecha_de_firma >= '2026-11-01T00:00:00') OR (ultima_actualizacion >= '2026-11-01T00:00:00' AND ultima_actualizacion < '2026-11-24T00:00:00'))",
+    "$order": "id_contrato ASC, :id ASC",
+    "$limit": 5000
+  },
+  "conteo_api": 45597,
+  "conteo_api_final": 45597,
+  "unicidad_api": {
+    "total": "45597",
+    "ids_no_nulos": "45597",
+    "ids_unicos": "45597"
+  },
+  "conteo_nuevos": 45597,
+  "conteo_ya_vistos": 0,
+  "archivos": [
+    "data/variantes/semaforo/raw/datos.gov.co/jbjy-vk9h/fecha_ingesta=2026-11-24/20261125T213628-snapshot-db50f726/lote_00000.jsonl",
+    "data/variantes/semaforo/raw/datos.gov.co/jbjy-vk9h/fecha_ingesta=2026-11-24/20261125T213628-snapshot-db50f726/lote_00001.jsonl",
+    "data/variantes/semaforo/raw/datos.gov.co/jbjy-vk9h/fecha_ingesta=2026-11-24/20261125T213628-snapshot-db50f726/lote_00002.jsonl",
+    "data/variantes/semaforo/raw/datos.gov.co/jbjy-vk9h/fecha_ingesta=2026-11-24/20261125T213628-snapshot-db50f726/lote_00003.jsonl",
+    "data/variantes/semaforo/raw/datos.gov.co/jbjy-vk9h/fecha_ingesta=2026-11-24/20261125T213628-snapshot-db50f726/lote_00004.jsonl",
+    "data/variantes/semaforo/raw/datos.gov.co/jbjy-vk9h/fecha_ingesta=2026-11-24/20261125T213628-snapshot-db50f726/lote_00005.jsonl",
+    "data/variantes/semaforo/raw/datos.gov.co/jbjy-vk9h/fecha_ingesta=2026-11-24/20261125T213628-snapshot-db50f726/lote_00006.jsonl",
+    "data/variantes/semaforo/raw/datos.gov.co/jbjy-vk9h/fecha_ingesta=2026-11-24/20261125T213628-snapshot-db50f726/lote_00007.jsonl",
+    "data/variantes/semaforo/raw/datos.gov.co/jbjy-vk9h/fecha_ingesta=2026-11-24/20261125T213628-snapshot-db50f726/lote_00008.jsonl",
+    "data/variantes/semaforo/raw/datos.gov.co/jbjy-vk9h/fecha_ingesta=2026-11-24/20261125T213628-snapshot-db50f726/lote_00009.jsonl"
+  ],
+  "modo": "REUTILIZACION_SNAPSHOT_API_REAL",
+  "manifest_original": "evidencias/02_ingesta_20261124T194914-96080486ae.json",
+  "run_original": "20261124T194914-96080486ae",
+  "fecha_reutilizacion": "2026-11-25T21:43:17.509840-05:00",
+  "nota": "URL/conteo/parametros corresponden a extracción original; no hay consulta API nueva en esta ejecución."
+}

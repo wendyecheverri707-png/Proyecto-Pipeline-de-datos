@@ -1,0 +1,111 @@
+ Image secop-hadoop:3.4.1 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 568B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile.hadoop
+#2 transferring dockerfile: 327B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/apache/hadoop:3.4.1
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/3] FROM docker.io/apache/hadoop:3.4.1@sha256:69ffa97339aff768c4e6120c3fb27aa04c121402b1c8158408a5fb5be586a30e
+#5 resolve docker.io/apache/hadoop:3.4.1@sha256:69ffa97339aff768c4e6120c3fb27aa04c121402b1c8158408a5fb5be586a30e 0.0s done
+#5 CACHED
+
+#6 [internal] load build context
+#6 transferring context: 434B done
+#6 DONE 0.0s
+
+#7 [2/3] COPY infra/centos-archive.repo /etc/yum.repos.d/secop-archive.repo
+#7 DONE 0.0s
+
+#8 [3/3] RUN yum --disablerepo='*' --enablerepo=archive-base,archive-updates install -y python3 && yum clean all
+#8 0.389 Loaded plugins: fastestmirror, ovl
+#8 0.546 Determining fastest mirrors
+#8 8.358 Resolving Dependencies
+#8 8.360 --> Running transaction check
+#8 8.360 ---> Package python3.x86_64 0:3.6.8-21.el7_9 will be installed
+#8 8.385 --> Processing Dependency: python3-libs(x86-64) = 3.6.8-21.el7_9 for package: python3-3.6.8-21.el7_9.x86_64
+#8 8.603 --> Processing Dependency: python3-setuptools for package: python3-3.6.8-21.el7_9.x86_64
+#8 8.604 --> Processing Dependency: python3-pip for package: python3-3.6.8-21.el7_9.x86_64
+#8 8.606 --> Processing Dependency: libpython3.6m.so.1.0()(64bit) for package: python3-3.6.8-21.el7_9.x86_64
+#8 8.607 --> Running transaction check
+#8 8.607 ---> Package python3-libs.x86_64 0:3.6.8-21.el7_9 will be installed
+#8 8.623 --> Processing Dependency: libtirpc.so.1()(64bit) for package: python3-libs-3.6.8-21.el7_9.x86_64
+#8 8.627 ---> Package python3-pip.noarch 0:9.0.3-8.el7 will be installed
+#8 8.628 ---> Package python3-setuptools.noarch 0:39.2.0-10.el7 will be installed
+#8 8.628 --> Running transaction check
+#8 8.629 ---> Package libtirpc.x86_64 0:0.2.4-0.16.el7 will be installed
+#8 8.841 --> Finished Dependency Resolution
+#8 8.897 
+#8 8.897 Dependencies Resolved
+#8 8.900 
+#8 8.900 ================================================================================
+#8 8.900  Package                Arch       Version            Repository           Size
+#8 8.900 ================================================================================
+#8 8.900 Installing:
+#8 8.900  python3                x86_64     3.6.8-21.el7_9     archive-updates      71 k
+#8 8.900 Installing for dependencies:
+#8 8.900  libtirpc               x86_64     0.2.4-0.16.el7     archive-base         89 k
+#8 8.900  python3-libs           x86_64     3.6.8-21.el7_9     archive-updates     7.0 M
+#8 8.900  python3-pip            noarch     9.0.3-8.el7        archive-base        1.6 M
+#8 8.900  python3-setuptools     noarch     39.2.0-10.el7      archive-base        629 k
+#8 8.900 
+#8 8.900 Transaction Summary
+#8 8.900 ================================================================================
+#8 8.900 Install  1 Package (+4 Dependent packages)
+#8 8.900 
+#8 8.901 Total download size: 9.3 M
+#8 8.901 Installed size: 48 M
+#8 8.901 Downloading packages:
+#8 9.854 --------------------------------------------------------------------------------
+#8 9.854 Total                                              9.8 MB/s | 9.3 MB  00:00     
+#8 9.870 Running transaction check
+#8 9.882 Running transaction test
+#8 9.922 Transaction test succeeded
+#8 9.922 Running transaction
+#8 9.971   Installing : libtirpc-0.2.4-0.16.el7.x86_64                               1/5 
+#8 10.57   Installing : python3-setuptools-39.2.0-10.el7.noarch                      2/5 
+#8 10.92   Installing : python3-pip-9.0.3-8.el7.noarch                               3/5 
+#8 10.94   Installing : python3-3.6.8-21.el7_9.x86_64                                4/5 
+#8 12.25   Installing : python3-libs-3.6.8-21.el7_9.x86_64                           5/5 
+#8 12.30   Verifying  : libtirpc-0.2.4-0.16.el7.x86_64                               1/5 
+#8 12.31   Verifying  : python3-libs-3.6.8-21.el7_9.x86_64                           2/5 
+#8 12.32   Verifying  : python3-3.6.8-21.el7_9.x86_64                                3/5 
+#8 12.33   Verifying  : python3-setuptools-39.2.0-10.el7.noarch                      4/5 
+#8 12.34   Verifying  : python3-pip-9.0.3-8.el7.noarch                               5/5 
+#8 12.43 
+#8 12.43 Installed:
+#8 12.43   python3.x86_64 0:3.6.8-21.el7_9                                               
+#8 12.43 
+#8 12.43 Dependency Installed:
+#8 12.43   libtirpc.x86_64 0:0.2.4-0.16.el7   python3-libs.x86_64 0:3.6.8-21.el7_9       
+#8 12.43   python3-pip.noarch 0:9.0.3-8.el7   python3-setuptools.noarch 0:39.2.0-10.el7  
+#8 12.43 
+#8 12.43 Complete!
+#8 12.62 Loaded plugins: fastestmirror, ovl
+#8 12.68 Cleaning repos: archive-base archive-updates base epel extras updates
+#8 12.72 Cleaning up list of fastest mirrors
+#8 DONE 12.8s
+
+#9 exporting to image
+#9 exporting layers
+#9 exporting layers 2.6s done
+#9 exporting manifest sha256:8685fcf12656faaf43bac866fc50ce8f14555525424734fdf5899024756a3119 done
+#9 exporting config sha256:4593e073712968d594aeb51b05e6bf03ac35ed9465a952c79c1774965bbb7b17 done
+#9 exporting attestation manifest sha256:5f6098ff206fa9040c88f6ce427d6dddf187d03881920bd579cf42d7934b4cae 0.0s done
+#9 exporting manifest list sha256:617e315363c7d96fb736afc518af50d96f9e6a2501c6b9ea69528fa4686c6119 done
+#9 naming to docker.io/library/secop-hadoop:3.4.1 done
+#9 unpacking to docker.io/library/secop-hadoop:3.4.1
+#9 unpacking to docker.io/library/secop-hadoop:3.4.1 0.9s done
+#9 DONE 3.6s
+
+#10 resolving provenance for metadata file
+#10 DONE 0.0s
+ Image secop-hadoop:3.4.1 Built 

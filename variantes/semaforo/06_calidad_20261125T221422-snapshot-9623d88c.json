@@ -1,0 +1,44 @@
+{
+  "run_id": "20261125T221422-snapshot-9623d88c",
+  "raw": 45597,
+  "con_id": 45597,
+  "versiones_unicas": 45597,
+  "duplicados_o_versiones_anteriores": 0,
+  "descartados": 0,
+  "curada": 45597,
+  "departamento_desconocido": 977,
+  "validaciones": {
+    "raw_no_vacio": true,
+    "curada_no_vacia": true,
+    "sin_nulos_clave": true,
+    "sin_duplicados": true,
+    "valor_no_negativo": true,
+    "reconciliacion": true,
+    "mapreduce_spark": true
+  },
+  "motivos": {},
+  "estado": "PASS",
+  "transformaciones": {
+    "antes_parseo": 45597,
+    "despues_id_valido": 45597,
+    "despues_dedup": 45597,
+    "despues_validacion": 45597,
+    "actualizacion_fuente_presente": 1064,
+    "categorias_sin_informacion": {
+      "departamento": 0,
+      "ciudad": 0,
+      "entidad": 0,
+      "modalidad": 0,
+      "estado": 0
+    }
+  },
+  "rangos_temporales": {
+    "firma_min": "2026-11-01",
+    "firma_max": "2026-11-22",
+    "ingesta_min_utc": "2026-11-25 00:49:14.781000",
+    "ingesta_max_utc": "2026-11-25 00:49:14.781000",
+    "actualizacion_max_utc": "2026-11-22 02:16:00.222000"
+  },
+  "reutilizado_de": "evidencias/variantes/semaforo/06_calidad_20261125T213628-snapshot-db50f726.json",
+  "motivo_reutilizacion": "Consumidor cero mensajes nuevos: RAW sin cambios, no se ejecutó de nuevo batch"
+}

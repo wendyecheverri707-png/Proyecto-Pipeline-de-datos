@@ -1,0 +1,11 @@
+{
+  "grupo": "secop-semaforo-hdfs",
+  "mensajes": 0,
+  "por_particion": {},
+  "offsets_finales": {
+    "0": 15269,
+    "1": 15269,
+    "2": 15059
+  },
+  "archivos_hdfs": []
+}

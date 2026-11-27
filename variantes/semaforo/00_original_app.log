@@ -1,0 +1,4 @@
+ Container observatorio-secop-spark-run-bcceb1e0deb3 Creating 
+ Container observatorio-secop-spark-run-bcceb1e0deb3 Created 
+2026-11-26 02:38:07.681 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+{"graficos":4,"html_bytes":4804239,"metricas":[{"etiqueta":"Contratos","valor":"45.597"},{"etiqueta":"Valor contractual","valor":"$ 6.327.184.193.899 COP"},{"etiqueta":"Valor promedio","valor":"$ 138.763.168 COP"},{"etiqueta":"Categorías geográficas","valor":"34"}],"pass":true,"revision_visual":"PENDIENTE: host de navegador CUA no disponible; verificación funcional con AppTest","validaciones":{"graficos":true,"html_fuente":true,"html_graficos":true,"html_sin_script_externo":true,"sin_error_consulta":true,"sin_excepciones":true,"streaming_visible":true,"tarjetas":true}}

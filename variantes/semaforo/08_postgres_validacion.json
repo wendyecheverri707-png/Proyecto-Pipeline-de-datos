@@ -1,0 +1,52 @@
+{
+  "run_id": "20261125T223521-snapshot-d2590144",
+  "contratos": 45597,
+  "valor_total": "6327184193899.17",
+  "valor_promedio": "138763168.50",
+  "inicio": "2026-11-01",
+  "corte_exclusivo": "2026-11-24",
+  "dimensiones": {
+    "kpi_departamento": {
+      "filas": 34,
+      "contratos": 45597,
+      "valor_total": "6327184193899.17"
+    },
+    "kpi_entidad": {
+      "filas": 2336,
+      "contratos": 45597,
+      "valor_total": "6327184193899.17"
+    },
+    "kpi_modalidad": {
+      "filas": 12,
+      "contratos": 45597,
+      "valor_total": "6327184193899.17"
+    },
+    "kpi_mensual": {
+      "filas": 1,
+      "contratos": 45597,
+      "valor_total": "6327184193899.17"
+    }
+  },
+  "streaming": {
+    "filas": 34,
+    "eventos": 45597,
+    "provisionales": 0
+  },
+  "departamento_lider": {
+    "departamento": "DISTRITO CAPITAL DE BOGOTÁ",
+    "contratos": 7636,
+    "valor_total": "2466581369269.20"
+  },
+  "validaciones": {
+    "general_positivo": true,
+    "promedio_correcto": true,
+    "cohorte_coherente": true,
+    "kpi_departamento": true,
+    "kpi_entidad": true,
+    "kpi_modalidad": true,
+    "kpi_mensual": true,
+    "stream_ventanas_validas": true,
+    "stream_consolidado": true
+  },
+  "pass": true
+}

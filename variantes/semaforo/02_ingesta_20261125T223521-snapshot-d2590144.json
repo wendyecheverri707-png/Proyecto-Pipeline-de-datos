@@ -1,0 +1,30 @@
+{
+  "run_id": "20261125T223521-snapshot-d2590144",
+  "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json",
+  "fuente": "datos.gov.co",
+  "dataset": "jbjy-vk9h",
+  "fecha_ingesta": "2026-11-24T19:49:14.781-05:00",
+  "start_date": "2026-11-01",
+  "watermark_anterior": "2026-11-24",
+  "watermark_nuevo": "2026-11-24",
+  "parametros": {
+    "$where": "fecha_de_firma >= '2026-11-01T00:00:00' AND fecha_de_firma < '2026-11-24T00:00:00' AND ((fecha_de_firma >= '2026-11-01T00:00:00') OR (ultima_actualizacion >= '2026-11-01T00:00:00' AND ultima_actualizacion < '2026-11-24T00:00:00'))",
+    "$order": "id_contrato ASC, :id ASC",
+    "$limit": 5000
+  },
+  "conteo_api": 45597,
+  "conteo_api_final": 45597,
+  "unicidad_api": {
+    "total": "45597",
+    "ids_no_nulos": "45597",
+    "ids_unicos": "45597"
+  },
+  "conteo_nuevos": 0,
+  "conteo_ya_vistos": 45597,
+  "archivos": [],
+  "modo": "REUTILIZACION_SNAPSHOT_API_REAL",
+  "manifest_original": "evidencias/02_ingesta_20261124T194914-96080486ae.json",
+  "run_original": "20261124T194914-96080486ae",
+  "fecha_reutilizacion": "2026-11-25T22:35:28.659549-05:00",
+  "nota": "URL/conteo/parametros corresponden a extracción original; no hay consulta API nueva en esta ejecución."
+}

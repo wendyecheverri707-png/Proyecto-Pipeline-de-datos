@@ -1,0 +1,16 @@
+{
+  "general": {
+    "contratos": 45597,
+    "valor_total": "6327184193899.17",
+    "valor_promedio": "138763168.495716",
+    "departamentos": 34
+  },
+  "tablas": {
+    "kpi_departamento": 34,
+    "kpi_entidad": 2336,
+    "kpi_modalidad": 12,
+    "kpi_mensual": 1,
+    "kpi_diario": 22
+  },
+  "fecha_corte_exclusiva": "2026-11-24"
+}

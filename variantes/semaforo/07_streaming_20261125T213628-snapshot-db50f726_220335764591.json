@@ -1,0 +1,284 @@
+{
+  "antes": {
+    "ventanas": 0,
+    "eventos": 0,
+    "micro_lotes": 0
+  },
+  "despues": {
+    "ventanas": 34,
+    "eventos": 45597,
+    "micro_lotes": 2
+  },
+  "kafka_dedup": {
+    "input_rows": 45597,
+    "progreso": [
+      {
+        "id": "78e0e3ab-362b-4e87-9653-3bb186931bd1",
+        "runId": "3ee0b1e1-4363-4144-8a25-b7589e9f52a2",
+        "name": null,
+        "timestamp": "2026-11-26T03:01:26.378Z",
+        "batchId": 0,
+        "batchDuration": 101251,
+        "durationMs": {
+          "addBatch": 88017,
+          "commitOffsets": 1549,
+          "getBatch": 470,
+          "latestOffset": 5092,
+          "queryPlanning": 5670,
+          "triggerExecution": 101230,
+          "walCommit": 267
+        },
+        "eventTime": {
+          "avg": "2026-11-25T00:49:14.781Z",
+          "max": "2026-11-25T00:49:14.781Z",
+          "min": "2026-11-25T00:49:14.781Z",
+          "watermark": "1970-01-01T00:00:00.000Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "dedupeWithinWatermark",
+            "numRowsTotal": 45597,
+            "numRowsUpdated": 45597,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 9928,
+            "allRemovalsTimeMs": 141,
+            "commitTimeMs": 977,
+            "memoryUsedBytes": 9807072,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 8,
+            "numStateStoreInstances": 8,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 0,
+              "loadedMapCacheMissCount": 0,
+              "numDroppedDuplicateRows": 0,
+              "stateOnCurrentVersionSizeBytes": 9805920
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "KafkaV2[Subscribe[secop.semaforo.contracts.raw]]",
+            "startOffset": "None",
+            "endOffset": "{'secop.semaforo.contracts.raw': {'0': 15269, '1': 15269, '2': 15059}}",
+            "latestOffset": "{'secop.semaforo.contracts.raw': {'0': 15269, '1': 15269, '2': 15059}}",
+            "numInputRows": 45597,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 450.3362929748842,
+            "metrics": {
+              "avgOffsetsBehindLatest": "0.0",
+              "maxOffsetsBehindLatest": "0",
+              "minOffsetsBehindLatest": "0"
+            }
+          }
+        ],
+        "sink": {
+          "description": "FileSink[hdfs://namenode:8020/datalake/variantes/semaforo/streaming/eventos_unicos]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 45597,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 450.3362929748842,
+        "observedMetrics": {}
+      },
+      {
+        "id": "78e0e3ab-362b-4e87-9653-3bb186931bd1",
+        "runId": "3ee0b1e1-4363-4144-8a25-b7589e9f52a2",
+        "name": null,
+        "timestamp": "2026-11-26T03:03:07.870Z",
+        "batchId": 1,
+        "batchDuration": 3805,
+        "durationMs": {
+          "addBatch": 3265,
+          "commitOffsets": 100,
+          "getBatch": 0,
+          "latestOffset": 4,
+          "queryPlanning": 227,
+          "triggerExecution": 3805,
+          "walCommit": 121
+        },
+        "eventTime": {
+          "watermark": "2026-11-25T00:39:14.781Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "dedupeWithinWatermark",
+            "numRowsTotal": 45597,
+            "numRowsUpdated": 0,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 89,
+            "allRemovalsTimeMs": 40,
+            "commitTimeMs": 1777,
+            "memoryUsedBytes": 19892128,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 8,
+            "numStateStoreInstances": 8,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 8,
+              "loadedMapCacheMissCount": 0,
+              "numDroppedDuplicateRows": 0,
+              "stateOnCurrentVersionSizeBytes": 10084752
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "KafkaV2[Subscribe[secop.semaforo.contracts.raw]]",
+            "startOffset": "{'secop.semaforo.contracts.raw': {'0': 15269, '1': 15269, '2': 15059}}",
+            "endOffset": "{'secop.semaforo.contracts.raw': {'0': 15269, '1': 15269, '2': 15059}}",
+            "latestOffset": "{'secop.semaforo.contracts.raw': {'0': 15269, '1': 15269, '2': 15059}}",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {
+              "avgOffsetsBehindLatest": "0.0",
+              "maxOffsetsBehindLatest": "0",
+              "minOffsetsBehindLatest": "0"
+            }
+          }
+        ],
+        "sink": {
+          "description": "FileSink[hdfs://namenode:8020/datalake/variantes/semaforo/streaming/eventos_unicos]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      }
+    ]
+  },
+  "ventanas": {
+    "input_rows": 45597,
+    "progreso": [
+      {
+        "id": "24b2d86b-a2f3-45a7-b489-4df9ac30327c",
+        "runId": "23123787-069e-4a0d-9f90-2f98867e43eb",
+        "name": null,
+        "timestamp": "2026-11-26T03:03:15.733Z",
+        "batchId": 0,
+        "batchDuration": 13140,
+        "durationMs": {
+          "addBatch": 10755,
+          "commitOffsets": 119,
+          "getBatch": 431,
+          "latestOffset": 158,
+          "queryPlanning": 1470,
+          "triggerExecution": 13137,
+          "walCommit": 152
+        },
+        "eventTime": {
+          "avg": "2026-11-25T00:49:14.781Z",
+          "max": "2026-11-25T00:49:14.781Z",
+          "min": "2026-11-25T00:49:14.781Z",
+          "watermark": "1970-01-01T00:00:00.000Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 34,
+            "numRowsUpdated": 34,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 1905,
+            "allRemovalsTimeMs": 68,
+            "commitTimeMs": 1084,
+            "memoryUsedBytes": 11416,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 8,
+            "numStateStoreInstances": 8,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 0,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 10264
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[hdfs://namenode:8020/datalake/variantes/semaforo/streaming/eventos_unicos]",
+            "startOffset": "None",
+            "endOffset": "{'logOffset': 0}",
+            "latestOffset": "None",
+            "numInputRows": 45597,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 3470.0913242009133,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "ForeachBatchSink",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 45597,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 3470.0913242009133,
+        "observedMetrics": {}
+      },
+      {
+        "id": "24b2d86b-a2f3-45a7-b489-4df9ac30327c",
+        "runId": "23123787-069e-4a0d-9f90-2f98867e43eb",
+        "name": null,
+        "timestamp": "2026-11-26T03:03:28.897Z",
+        "batchId": 1,
+        "batchDuration": 6600,
+        "durationMs": {
+          "addBatch": 5434,
+          "commitOffsets": 598,
+          "getBatch": 1,
+          "latestOffset": 0,
+          "queryPlanning": 351,
+          "triggerExecution": 6600,
+          "walCommit": 141
+        },
+        "eventTime": {
+          "watermark": "2026-11-25T00:39:14.781Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 34,
+            "numRowsUpdated": 0,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 1038,
+            "allRemovalsTimeMs": 219,
+            "commitTimeMs": 2396,
+            "memoryUsedBytes": 14408,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 8,
+            "numStateStoreInstances": 8,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 16,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 10248
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[hdfs://namenode:8020/datalake/variantes/semaforo/streaming/eventos_unicos]",
+            "startOffset": "{'logOffset': 0}",
+            "endOffset": "{'logOffset': 0}",
+            "latestOffset": "None",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "ForeachBatchSink",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      }
+    ]
+  },
+  "checkpoint": "/datalake/variantes/semaforo/checkpoints/secop-windows-v1",
+  "modo": "availableNow"
+}

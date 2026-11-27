@@ -1,0 +1,5 @@
+
+GROUP               TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+secop-semaforo-hdfs secop.semaforo.contracts.raw 0          30538           30538           0               -               -               -
+secop-semaforo-hdfs secop.semaforo.contracts.raw 2          30118           30118           0               -               -               -
+secop-semaforo-hdfs secop.semaforo.contracts.raw 1          30538           30538           0               -               -               -

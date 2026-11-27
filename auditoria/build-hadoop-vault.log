@@ -1,0 +1,98 @@
+ Image secop-hadoop:3.4.1 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 568B done
+#1 DONE 0.0s
+
+#2 [1/2] FROM docker.io/apache/hadoop:3.4.1@sha256:69ffa97339aff768c4e6120c3fb27aa04c121402b1c8158408a5fb5be586a30e
+#2 resolve docker.io/apache/hadoop:3.4.1@sha256:69ffa97339aff768c4e6120c3fb27aa04c121402b1c8158408a5fb5be586a30e 0.0s done
+#2 CACHED
+
+#3 [internal] load build definition from Dockerfile.hadoop
+#3 transferring dockerfile: 534B done
+#3 DONE 0.0s
+
+#4 [internal] load metadata for docker.io/apache/hadoop:3.4.1
+#4 DONE 0.0s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 2B done
+#5 DONE 0.0s
+
+#6 [2/2] RUN yum --disablerepo='*'     --repofrompath=archive-base,https://vault.centos.org/7.9.2009/os/x86_64/     --repofrompath=archive-updates,https://vault.centos.org/7.9.2009/updates/x86_64/     --enablerepo=archive-base --enablerepo=archive-updates     --nogpgcheck install -y python3 && yum clean all
+#6 0.388 Loaded plugins: fastestmirror, ovl
+#6 0.471 Usage: yum [options] COMMAND
+#6 0.471 
+#6 0.471 List of Commands:
+#6 0.471 
+#6 0.471 check          Check for problems in the rpmdb
+#6 0.471 check-update   Check for available package updates
+#6 0.471 clean          Remove cached data
+#6 0.471 deplist        List a package's dependencies
+#6 0.471 distribution-synchronization Synchronize installed packages to the latest available versions
+#6 0.471 downgrade      downgrade a package
+#6 0.471 erase          Remove a package or packages from your system
+#6 0.471 fs             Acts on the filesystem data of the host, mainly for removing docs/lanuages for minimal hosts.
+#6 0.471 fssnapshot     Creates filesystem snapshots, or lists/deletes current snapshots.
+#6 0.471 groups         Display, or use, the groups information
+#6 0.471 help           Display a helpful usage message
+#6 0.471 history        Display, or use, the transaction history
+#6 0.471 info           Display details about a package or group of packages
+#6 0.471 install        Install a package or packages on your system
+#6 0.471 list           List a package or groups of packages
+#6 0.471 load-transaction load a saved transaction from filename
+#6 0.471 makecache      Generate the metadata cache
+#6 0.471 provides       Find what package provides the given value
+#6 0.471 reinstall      reinstall a package
+#6 0.471 repo-pkgs      Treat a repo. as a group of packages, so we can install/remove all of them
+#6 0.471 repolist       Display the configured software repositories
+#6 0.471 search         Search package details for the given string
+#6 0.471 shell          Run an interactive yum shell
+#6 0.471 swap           Simple way to swap packages, instead of using shell
+#6 0.471 update         Update a package or packages on your system
+#6 0.471 update-minimal Works like upgrade, but goes to the 'newest' package match which fixes a problem that affects your system
+#6 0.471 updateinfo     Acts on repository update information
+#6 0.471 upgrade        Update packages taking obsoletes into account
+#6 0.471 version        Display a version for the machine and/or available repos.
+#6 0.471 
+#6 0.471 
+#6 0.471 Command line error: no such option: --repofrompath
+#6 ERROR: process "/bin/sh -c yum --disablerepo='*'     --repofrompath=archive-base,https://vault.centos.org/7.9.2009/os/x86_64/     --repofrompath=archive-updates,https://vault.centos.org/7.9.2009/updates/x86_64/     --enablerepo=archive-base --enablerepo=archive-updates     --nogpgcheck install -y python3 && yum clean all" did not complete successfully: exit code: 1
+------
+ > [2/2] RUN yum --disablerepo='*'     --repofrompath=archive-base,https://vault.centos.org/7.9.2009/os/x86_64/     --repofrompath=archive-updates,https://vault.centos.org/7.9.2009/updates/x86_64/     --enablerepo=archive-base --enablerepo=archive-updates     --nogpgcheck install -y python3 && yum clean all:
+0.471 shell          Run an interactive yum shell
+0.471 swap           Simple way to swap packages, instead of using shell
+0.471 update         Update a package or packages on your system
+0.471 update-minimal Works like upgrade, but goes to the 'newest' package match which fixes a problem that affects your system
+0.471 updateinfo     Acts on repository update information
+0.471 upgrade        Update packages taking obsoletes into account
+0.471 version        Display a version for the machine and/or available repos.
+0.471 
+0.471 
+0.471 Command line error: no such option: --repofrompath
+------
+Dockerfile.hadoop:5
+
+--------------------
+
+   4 |     # Repositorios archivados explícitos, sin cambiar la versión de Hadoop.
+
+   5 | >>> RUN yum --disablerepo='*' \
+
+   6 | >>>     --repofrompath=archive-base,https://vault.centos.org/7.9.2009/os/x86_64/ \
+
+   7 | >>>     --repofrompath=archive-updates,https://vault.centos.org/7.9.2009/updates/x86_64/ \
+
+   8 | >>>     --enablerepo=archive-base --enablerepo=archive-updates \
+
+   9 | >>>     --nogpgcheck install -y python3 && yum clean all
+
+  10 |     
+
+--------------------
+
+failed to solve: process "/bin/sh -c yum --disablerepo='*'     --repofrompath=archive-base,https://vault.centos.org/7.9.2009/os/x86_64/     --repofrompath=archive-updates,https://vault.centos.org/7.9.2009/updates/x86_64/     --enablerepo=archive-base --enablerepo=archive-updates     --nogpgcheck install -y python3 && yum clean all" did not complete successfully: exit code: 1
+
+
+
+View build details: docker-desktop://dashboard/build/default/default/str3ozu6l8l24gadsx1x26hl8
+

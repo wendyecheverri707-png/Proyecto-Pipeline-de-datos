@@ -1,0 +1,14 @@
+{
+  "raw_jsonl_bytes": 397489940,
+  "parquet_bytes": 3941751,
+  "ratio_raw_parquet": 100.84095621463659,
+  "filas_curadas": 45597,
+  "particiones": [
+    "year",
+    "month"
+  ],
+  "nota": "Comparación de almacenamiento; incluye diferencias de columnas y deduplicación, no solo compresión.",
+  "run_id": "20261125T223521-snapshot-d2590144",
+  "reutilizado_de": "evidencias/variantes/semaforo/05_parquet_20261125T221907-snapshot-76f812c9.json",
+  "motivo_reutilizacion": "Consumidor cero mensajes nuevos: RAW sin cambios, no se ejecutó de nuevo batch"
+}

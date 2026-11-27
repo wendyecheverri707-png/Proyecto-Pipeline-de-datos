@@ -1,0 +1,32 @@
+{
+  "validaciones": {
+    "republicados": true,
+    "consumidos": true,
+    "raw_aumenta": true,
+    "contratos_estables": true,
+    "valor_estable": true,
+    "curada_unica": true,
+    "stream_lee_replay": true,
+    "replay_deduplicado_por_estado": true,
+    "replay_no_descartado_por_tardanza": true,
+    "stream_no_duplica": true,
+    "stream_contratos_originales": true
+  },
+  "mensajes_republicados": 45597,
+  "raw_antes": 45597,
+  "raw_despues": 91194,
+  "curada": 45597,
+  "duplicados_descartados_streaming": 45597,
+  "tardios_descartados_streaming": 0,
+  "stream_antes": {
+    "ventanas": 34,
+    "eventos": 45597,
+    "micro_lotes": 2
+  },
+  "stream_despues": {
+    "ventanas": 34,
+    "eventos": 45597,
+    "micro_lotes": 3
+  },
+  "pass": true
+}
