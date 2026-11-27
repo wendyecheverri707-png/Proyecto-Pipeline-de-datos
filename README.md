@@ -3,8 +3,8 @@
 Proyecto final de Gestión de Datos Masivos G002, Institución Universitaria Pascual Bravo, 2026-2.
 
 ## Participantes
-Santiago Vargas
-Samuel Rendon
+Santiago Vargas,
+Samuel Rendon,
 Wendy Echeverri
 
 ## Pregunta y fuente
