@@ -2,6 +2,11 @@
 
 Proyecto final de Gestión de Datos Masivos G002, Institución Universitaria Pascual Bravo, 2026-2.
 
+## Participantes
+Santiago Vargas
+Samuel Rendon
+Wendy Echeverri
+
 ## Pregunta y fuente
 
 ¿Dónde se concentra el valor contractual de esta cohorte y qué tan completa es la ubicación de las entidades? Usuarios: ciudadanía y analistas. API oficial: https://www.datos.gov.co/resource/jbjy-vk9h.json . Metadatos: https://www.datos.gov.co/api/views/jbjy-vk9h.json . Referencia metodológica: https://github.com/aleixopirez/indicadores-colombia .
