@@ -1,0 +1,174 @@
+name: observatorio-secop-entrega
+services:
+  kafka:
+    image: apache/kafka:4.1.2
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      CLUSTER_ID: '4L6g3nShT-eMCtK--X86sw'
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_LISTENERS: EXTERNAL://:9092,INTERNAL://:19092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: EXTERNAL://localhost:9092,INTERNAL://kafka:19092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: EXTERNAL:PLAINTEXT,INTERNAL:PLAINTEXT,CONTROLLER:PLAINTEXT
+      KAFKA_INTER_BROKER_LISTENER_NAME: INTERNAL
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: 'false'
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+      KAFKA_HEAP_OPTS: '-Xms256m -Xmx512m'
+    ports: ['127.0.0.1:9092:9092']
+    volumes: [kafka-data:/var/lib/kafka/data]
+    stop_grace_period: 60s
+    healthcheck:
+      test: ['CMD-SHELL', '/opt/kafka/bin/kafka-broker-api-versions.sh --bootstrap-server localhost:9092 >/dev/null 2>&1']
+      interval: 30s
+      timeout: 30s
+      retries: 20
+      start_period: 20s
+  namenode:
+    build:
+      context: .
+      dockerfile: infra/Dockerfile.hadoop
+    image: secop-hadoop:3.4.1
+    hostname: namenode
+    user: root
+    command: ['hdfs', 'namenode']
+    env_file: hadoop.env
+    environment:
+      ENSURE_NAMENODE_DIR: /hadoop/dfs/name
+      HADOOP_HEAPSIZE_MAX: 512m
+    ports: ['127.0.0.1:9870:9870', '127.0.0.1:8020:8020']
+    volumes: [nn-data:/hadoop/dfs, '.:/proyecto']
+    healthcheck:
+      test: ['CMD-SHELL', 'hdfs dfsadmin -safemode get 2>/dev/null | grep -q OFF']
+      interval: 10s
+      timeout: 15s
+      retries: 30
+      start_period: 20s
+  datanode:
+    image: apache/hadoop:3.4.1
+    hostname: datanode
+    user: root
+    command: ['hdfs', 'datanode']
+    env_file: hadoop.env
+    environment:
+      HADOOP_HEAPSIZE_MAX: 512m
+    depends_on: [namenode]
+    volumes: [dn-data:/hadoop/dfs]
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: secop
+      POSTGRES_USER: pipeline
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-pipeline}
+    ports: ['127.0.0.1:5433:5432']
+    volumes: [pg-data:/var/lib/postgresql/data, './postgres/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro', '${SERVICIO_SNAPSHOT_SQL:-./postgres/02_servicio_snapshot.sql}:/docker-entrypoint-initdb.d/02-servicio_snapshot.sql:ro']
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U pipeline -d secop']
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  spark:
+    build:
+      context: .
+      dockerfile: infra/Dockerfile.spark
+    image: secop-spark:4.0.2
+    user: root
+    working_dir: /proyecto
+    profiles: [jobs]
+    entrypoint: []
+    command: ['python3', '-m', 'ingesta.extraer']
+    environment: &job-env
+      PYTHONPATH: /proyecto
+      HADOOP_USER_NAME: root
+      KAFKA_BOOTSTRAP: kafka:19092
+      HDFS_WEB: http://namenode:9870
+      HDFS_URI: hdfs://namenode:8020
+      PGHOST: postgres
+      PGDATABASE: secop
+      PGUSER: pipeline
+      PGPASSWORD: ${POSTGRES_PASSWORD:-pipeline}
+      START_DATE: ${START_DATE:-2026-11-01}
+      CUTOFF_DATE: ${CUTOFF_DATE:-}
+      OVERLAP_DAYS: ${OVERLAP_DAYS:-2}
+      PAGE_SIZE: ${PAGE_SIZE:-5000}
+      SOCRATA_TOKEN: ${SOCRATA_TOKEN:-}
+    volumes: ['.:/proyecto', 'ivy-data:/root/.ivy2.5.2']
+  dashboard:
+    image: secop-spark:4.0.2
+    profiles: [dashboard]
+    user: root
+    working_dir: /proyecto
+    entrypoint: []
+    command: ['python3', '-m', 'streamlit', 'run', 'visualizacion/app.py', '--server.address=0.0.0.0', '--server.port=8501']
+    environment: *job-env
+    volumes: ['.:/proyecto']
+    ports: ['127.0.0.1:8501:8501']
+    depends_on:
+      postgres:
+        condition: service_healthy
+  hiveserver2:
+    build: ./hive
+    image: secop-hive:4.0.1
+    profiles: [hive]
+    environment:
+      SERVICE_NAME: hiveserver2
+      SERVICE_OPTS: '-Dhive.server2.enable.doAs=false'
+    ports: ['127.0.0.1:10000:10000']
+    volumes: ['./hive:/proyecto/hive:ro', 'hive-meta:/opt/hive/metastore_db']
+    stop_grace_period: 60s
+    depends_on:
+      namenode:
+        condition: service_healthy
+  airflow:
+    build: ./airflow
+    image: secop-airflow:3.3.2
+    profiles: [airflow]
+    user: '0:0'
+    working_dir: ${PWD}
+    command: ['bash', '/opt/airflow/ejecutar.sh']
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: 'false'
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__CORE__DEFAULT_TIMEZONE: America/Bogota
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://pipeline:${POSTGRES_PASSWORD:-pipeline}@postgres:5432/airflow_secop
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/dags
+      SECOP_PROJECT_ROOT: ${PWD}
+      PGHOST: postgres
+      PGUSER: pipeline
+      PGPASSWORD: ${POSTGRES_PASSWORD:-pipeline}
+      PYTHONPATH: ${PWD}
+    volumes:
+      - ${PWD}:${PWD}
+      - ./airflow/dags:/opt/airflow/dags:ro
+      - /var/run/docker.sock:/var/run/docker.sock
+      - airflow-logs:/opt/airflow/logs
+    depends_on:
+      postgres:
+        condition: service_healthy
+  dashboard_semaforo:
+    image: secop-spark:4.0.2
+    profiles: [semaforo]
+    user: root
+    working_dir: /proyecto
+    entrypoint: []
+    command: ['python3', '-m', 'streamlit', 'run', 'variantes/semaforo/app.py', '--server.address=0.0.0.0', '--server.port=8501', '--theme.base=light', '--theme.primaryColor=#292827', '--theme.backgroundColor=#f0eeeb', '--theme.secondaryBackgroundColor=#d6d3ce', '--theme.textColor=#292827', '--browser.gatherUsageStats=false']
+    environment:
+      <<: *job-env
+      SECOP_VARIANT: semaforo
+    volumes: ['.:/proyecto']
+    ports: ['127.0.0.1:8502:8501']
+    depends_on:
+      postgres:
+        condition: service_healthy
+volumes:
+  kafka-data:
+  nn-data:
+  dn-data:
+  pg-data:
+  ivy-data:
+  airflow-logs:
+  hive-meta:

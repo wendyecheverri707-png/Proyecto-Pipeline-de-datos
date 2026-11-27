@@ -1,0 +1,1 @@
+-- Inicio sin indicadores históricos: los jobs del pipeline publican sus propios resultados.

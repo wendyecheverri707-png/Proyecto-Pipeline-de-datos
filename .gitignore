@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+data/*
+!data/.gitkeep
+evidencias/*
+!evidencias/README.md
+!evidencias/validacion_local.txt
+visualizacion/dashboard.html
+entrega/
+spark-warehouse/
+artifacts/
+
+visualizacion/semaforo/

@@ -1,0 +1,5 @@
+FROM apache/hadoop:3.4.1
+USER root
+# CentOS 7 EOL: sustituir mirrorlist retirada por archivo oficial firmado.
+COPY infra/centos-archive.repo /etc/yum.repos.d/secop-archive.repo
+RUN yum --disablerepo='*' --enablerepo=archive-base,archive-updates install -y python3 && yum clean all

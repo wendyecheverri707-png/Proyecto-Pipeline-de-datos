@@ -1,0 +1,9 @@
+# Fotografía de contexto
+
+`bogota-panorama.jpg`: **Bogotá Colombia panorama**, fotografía de Dori, 27 de noviembre de 2009. Fuente: https://commons.wikimedia.org/wiki/File:Bogot%C3%A1_Colombia_panorama.jpg
+
+Licencia de la fotografía: **Creative Commons Attribution-Share Alike 3.0 Unported**, https://creativecommons.org/licenses/by-sa/3.0/ . Archivo descargado como miniatura 3840 × 815 del original. El encuadre de presentación se adapta por CSS (cover); las adaptaciones de la fotografía se ofrecen bajo la misma licencia. No se atribuye la fotografía al equipo del proyecto ni implica respaldo del autor al observatorio.
+
+URL descargada: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Bogot%C3%A1_Colombia_panorama.jpg/3840px-Bogot%C3%A1_Colombia_panorama.jpg
+
+Es una imagen histórica de contexto territorial. **No es evidencia de contratos, una captura del pipeline ni una fotografía de 2026.** La atribución, fecha y licencia son visibles en la app y en el HTML. Se incluye localmente y se embebe en el HTML autónomo para no depender de Internet durante la exposición.
