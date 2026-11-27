@@ -1,0 +1,17 @@
+ Container observatorio-secop-postgres-1 Running 
+ Container observatorio-secop-kafka-1 Running 
+ Container observatorio-secop-namenode-1 Running 
+ Container observatorio-secop-datanode-1 Running 
+ Container observatorio-secop-kafka-1 Waiting 
+ Container observatorio-secop-namenode-1 Waiting 
+ Container observatorio-secop-datanode-1 Waiting 
+ Container observatorio-secop-postgres-1 Waiting 
+ Container observatorio-secop-datanode-1 Healthy 
+ Container observatorio-secop-postgres-1 Healthy 
+ Container observatorio-secop-namenode-1 Healthy 
+ Container observatorio-secop-kafka-1 Healthy 
+Live datanodes (1):
+Infraestructura verificada; iniciando ingesta
+ Container observatorio-secop-spark-run-0e11f1bc83c4 Creating 
+ Container observatorio-secop-spark-run-0e11f1bc83c4 Created 
+Error response from daemon: failed to create task for container: failed to create shim task: OCI runtime create failed: runc create failed: unable to start container process: error during container init: exec: "python": executable file not found in $PATH

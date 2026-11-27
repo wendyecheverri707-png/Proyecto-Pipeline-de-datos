@@ -1,0 +1,316 @@
+ Volume observatorio-secop_airflow-logs Creating 
+ Volume observatorio-secop_airflow-logs Created 
+ Container observatorio-secop-postgres-1 Running 
+ Container observatorio-secop-postgres-1 Waiting 
+ Container observatorio-secop-postgres-1 Healthy 
+ Container observatorio-secop-airflow-run-59e743c16c62 Creating 
+ Container observatorio-secop-airflow-run-59e743c16c62 Created 
+The container is run as root user. For security, consider using a regular user account.
+Base de metadatos Airflow disponible
+2026-11-25T01:41:25.700582Z [info     ] Performing upgrade to the metadata database [airflow.cli.commands.db_command] loc=db_command.py:134 url=postgresql+psycopg2://pipeline:***@postgres:5432/airflow_secop
+2026-11-25T01:41:27.300895Z [info     ] Context impl PostgresqlImpl.   [alembic.runtime.migration] loc=migration.py:205
+2026-11-25T01:41:27.302353Z [info     ] Will assume transactional DDL. [alembic.runtime.migration] loc=migration.py:208
+2026-11-25T01:41:36.888337Z [info     ] Context impl PostgresqlImpl.   [alembic.runtime.migration] loc=migration.py:205
+2026-11-25T01:41:36.888837Z [info     ] Will assume transactional DDL. [alembic.runtime.migration] loc=migration.py:208
+2026-11-25T01:41:36.899380Z [info     ] Creating Airflow database tables from the ORM [airflow.utils.db] loc=db.py:749
+2026-11-25T01:41:36.902315Z [info     ] Creating global lock context   [airflow.utils.db] loc=db.py:730
+2026-11-25T01:41:37.041217Z [info     ] Pool status: Pool size: 5  Connections in pool: 0 Current Overflow: -3 Current Checked out connections: 2 [airflow.utils.db] loc=db.py:733
+2026-11-25T01:41:37.042040Z [info     ] Creating metadata              [airflow.utils.db] loc=db.py:735
+2026-11-25T01:41:38.452808Z [info     ] Getting alembic config         [airflow.utils.db] loc=db.py:738
+2026-11-25T01:41:38.457855Z [info     ] Stamping migration head        [airflow.utils.db] loc=db.py:741
+2026-11-25T01:41:38.486284Z [info     ] Context impl PostgresqlImpl.   [alembic.runtime.migration] loc=migration.py:205
+2026-11-25T01:41:38.486824Z [info     ] Will assume transactional DDL. [alembic.runtime.migration] loc=migration.py:208
+2026-11-25T01:41:39.029421Z [info     ] Running stamp_revision  -> d2f4e1b3c5a7 [alembic.runtime.migration] loc=migration.py:611
+2026-11-25T01:41:39.042161Z [info     ] Airflow database tables created [airflow.utils.db] loc=db.py:744
+2026-11-25T01:41:39.043948Z [info     ] Context impl PostgresqlImpl.   [alembic.runtime.migration] loc=migration.py:205
+2026-11-25T01:41:39.044411Z [info     ] Will assume transactional DDL. [alembic.runtime.migration] loc=migration.py:208
+2026-11-25T01:41:39.049757Z [info     ] Creating FABDBManager tables from the ORM [airflow.providers.fab.auth_manager.models.db.FABDBManager] loc=db_manager.py:137
+2026-11-25T01:41:39.258225Z [info     ] Context impl PostgresqlImpl.   [alembic.runtime.migration] loc=migration.py:205
+2026-11-25T01:41:39.259341Z [info     ] Will assume transactional DDL. [alembic.runtime.migration] loc=migration.py:208
+2026-11-25T01:41:39.338307Z [info     ] Running stamp_revision  -> 02ca36b0235b [alembic.runtime.migration] loc=migration.py:611
+2026-11-25T01:41:39.361281Z [info     ] FABDBManager tables have been created from the ORM [airflow.providers.fab.auth_manager.models.db.FABDBManager] loc=db_manager.py:143
+2026-11-25T01:41:39.779490Z [info     ] Database migration done!       [airflow.cli.commands.db_command] loc=db_command.py:152
+No data found
+2026-11-25T01:42:34.617494Z [info     ] DAG bundles loaded: dags-folder [airflow.dag_processing.bundles.manager.DagBundlesManager] loc=manager.py:304
+2026-11-25T01:42:34.641820Z [info     ] Added new DAG bundle dags-folder to the database [airflow.dag_processing.bundles.manager.DagBundlesManager] loc=manager.py:378
+2026-11-25T01:42:34.660365Z [info     ] Filling up the DagBag from /opt/airflow/dags [airflow.dag_processing.dagbag.BundleDagBag] loc=dagbag.py:460
+2026-11-25T01:42:34.797247Z [error    ] Failed to resolve template field 'bash_command' [airflow.sdk.definitions._internal.templater] loc=templater.py:101
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/definitions/_internal/templater.py", line 99, in resolve_template_files
+    setattr(self, field, env.loader.get_source(env, content)[0])  # type: ignore
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/loaders.py", line 209, in get_source
+    raise TemplateNotFound(
+jinja2.exceptions.TemplateNotFound: 'bash orquestacion/pipeline.sh' not found in search path: '/opt/airflow/dags'
+2026-11-25T01:42:35.057411Z [info     ] Bulk-writing dags to db        [airflow.serialization.definitions.dag] count=1 loc=dag.py:218
+2026-11-25T01:42:35.169040Z [info     ] Creating ORM DAG for secop_pipeline [airflow.dag_processing.collection] loc=collection.py:102
+2026-11-25T01:42:35.226834Z [info     ] get next_dagrun_info_v2        [airflow.serialization.definitions.dag] last_automated_run_info=None loc=dag.py:453 next_info=None
+2026-11-25T01:42:35.228133Z [info     ] setting next dagrun info       [airflow.models.dag] loc=dag.py:848 next_dagrun=None next_dagrun_create_after=None next_dagrun_data_interval_end=None next_dagrun_data_interval_start=None next_dagrun_partition_date=None next_dagrun_partition_key=None
+2026-11-25T01:42:35.635402Z [info     ] DAG bundles loaded: dags-folder [airflow.dag_processing.bundles.manager.DagBundlesManager] loc=manager.py:304
+2026-11-25T01:42:35.682422Z [info     ] Filling up the DagBag from /opt/airflow/dags [airflow.dag_processing.dagbag.BundleDagBag] loc=dagbag.py:460
+2026-11-25T01:42:35.713320Z [error    ] Failed to resolve template field 'bash_command' [airflow.sdk.definitions._internal.templater] loc=templater.py:101
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/definitions/_internal/templater.py", line 99, in resolve_template_files
+    setattr(self, field, env.loader.get_source(env, content)[0])  # type: ignore
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/loaders.py", line 209, in get_source
+    raise TemplateNotFound(
+jinja2.exceptions.TemplateNotFound: 'bash orquestacion/pipeline.sh' not found in search path: '/opt/airflow/dags'
+2026-11-25T01:42:35.729809Z [info     ] Bulk-writing dags to db        [airflow.serialization.definitions.dag] count=1 loc=dag.py:218
+2026-11-25T01:42:35.752842Z [info     ] get next_dagrun_info_v2        [airflow.serialization.definitions.dag] last_automated_run_info=None loc=dag.py:453 next_info=None
+2026-11-25T01:42:35.753516Z [info     ] setting next dagrun info       [airflow.models.dag] loc=dag.py:848 next_dagrun=None next_dagrun_create_after=None next_dagrun_data_interval_end=None next_dagrun_data_interval_start=None next_dagrun_partition_date=None next_dagrun_partition_key=None
+2026-11-25T01:42:35.856282Z [info     ] creating dag run               [airflow.serialization.definitions.dag] loc=dag.py:615 logical_date=DateTime(2026, 11, 25, 1, 42, 34, 605338, tzinfo=Timezone('UTC')) partition_key=None run_after=DateTime(2026, 11, 25, 1, 42, 35, 633963, tzinfo=Timezone('UTC')) run_id=manual__2026-11-25T01:42:35.633963+00:00
+2026-11-25T01:42:36.462121Z [info     ] Created dag run.               [airflow.models.dagrun] dagrun=<DagRun secop_pipeline @ 2026-11-25 01:42:34.605338+00:00: manual__2026-11-25T01:42:35.633963+00:00, state:running, queued_at: None. run_type: manual> loc=dagrun.py:2464
+2026-11-25T01:42:36.666140Z [info     ] [DAG TEST] starting task_id=pipeline_completo map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1501
+2026-11-25T01:42:36.670261Z [info     ] [DAG TEST] running task <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [TaskInstanceState.SCHEDULED] ti_id=01a2105e-76ad-7a95-a8cc-0ff01cec9954> [airflow.sdk.definitions.dag] loc=dag.py:1504
+2026-11-25T01:43:09.249552Z [info     ] Task started                   [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a2105e-b2fe-758b-bdb0-67cf01d0f5ac hostname=5c58fbdd53f7 loc=task_instances.py:226 previous_state=queued ti_id=01a2105e-76ad-7a95-a8cc-0ff01cec9954
+2026-11-25T01:43:09.257584Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a2105e-b2fe-758b-bdb0-67cf01d0f5ac loc=task_instances.py:254 rows_affected=1 ti_id=01a2105e-76ad-7a95-a8cc-0ff01cec9954
+2026-11-25T01:43:09.316744Z [error    ] Exception rendering Jinja template for task 'pipeline_completo', field 'bash_command'. Template: 'bash orquestacion/pipeline.sh' [airflow.sdk.definitions._internal.templater] loc=templater.py:196
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/definitions/_internal/templater.py", line 189, in _do_render_template_fields
+    rendered_content = self.render_template(value, context, jinja_env, seen_oids)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/definitions/_internal/templater.py", line 257, in render_template
+    template = jinja_env.get_template(value)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/loaders.py", line 209, in get_source
+    raise TemplateNotFound(
+jinja2.exceptions.TemplateNotFound: 'bash orquestacion/pipeline.sh' not found in search path: '/opt/airflow/dags'
+2026-11-25T01:43:09.319208Z [error    ] Task failed with exception     [task] loc=task_runner.py:1676
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py", line 1573, in _run_task_and_map_outcome
+    if early_exit := _prepare(ti, log, context):
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py", line 197, in wrapper
+    return f(*inner_args, **inner_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py", line 1414, in _prepare
+    ti.render_templates(context=context, jinja_env=jinja_env)
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py", line 197, in wrapper
+    return f(*inner_args, **inner_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py", line 432, in render_templates
+    self.task.render_template_fields(context, jinja_env)
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/bases/operator.py", line 1652, in render_template_fields
+    self._do_render_template_fields(self, self.template_fields, context, jinja_env, set())
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/definitions/_internal/templater.py", line 189, in _do_render_template_fields
+    rendered_content = self.render_template(value, context, jinja_env, seen_oids)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/definitions/_internal/templater.py", line 257, in render_template
+    template = jinja_env.get_template(value)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/loaders.py", line 209, in get_source
+    raise TemplateNotFound(
+jinja2.exceptions.TemplateNotFound: 'bash orquestacion/pipeline.sh' not found in search path: '/opt/airflow/dags'
+2026-11-25T01:43:09.322950Z [info     ] ::group::Post Execute          [task] loc=task_runner.py:1677
+2026-11-25T01:43:09.483880Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a2105e-f922-7cee-ac8a-94672b8a11d8 loc=task_instances.py:485 new_state=up_for_retry rows_affected=1 ti_id=01a2105e-76ad-7a95-a8cc-0ff01cec9954
+2026-11-25T01:43:09.518504Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2379
+2026-11-25T01:43:09.555569Z [info     ] [DAG TEST] end task task_id=pipeline_completo map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1563
+2026-11-25T01:43:09.591292Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:10.625258Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:11.650899Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:12.696996Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:13.718660Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:14.741527Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:15.763043Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:16.786285Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:17.808258Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:18.828915Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:19.866688Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:20.887278Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:21.937422Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:22.966509Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:23.998286Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:25.019695Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:26.050078Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:27.201567Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:28.240464Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:29.262542Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:30.281645Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:31.306464Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:32.324425Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:33.348221Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:34.369269Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:35.387247Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:36.410133Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:37.431536Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:38.460048Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:39.480280Z [info     ] [DAG TEST] starting task_id=pipeline_completo map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1501
+2026-11-25T01:43:39.481342Z [info     ] [DAG TEST] running task <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [TaskInstanceState.SCHEDULED] ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de> [airflow.sdk.definitions.dag] loc=dag.py:1504
+2026-11-25T01:43:39.511900Z [info     ] Task started                   [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a2105f-6ee0-7b4c-b344-9ca0235cba1f hostname=5c58fbdd53f7 loc=task_instances.py:226 previous_state=queued ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de
+2026-11-25T01:43:39.517403Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a2105f-6ee0-7b4c-b344-9ca0235cba1f loc=task_instances.py:254 rows_affected=1 ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de
+2026-11-25T01:43:39.545135Z [error    ] Exception rendering Jinja template for task 'pipeline_completo', field 'bash_command'. Template: 'bash orquestacion/pipeline.sh' [airflow.sdk.definitions._internal.templater] loc=templater.py:196
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/definitions/_internal/templater.py", line 189, in _do_render_template_fields
+    rendered_content = self.render_template(value, context, jinja_env, seen_oids)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/definitions/_internal/templater.py", line 257, in render_template
+    template = jinja_env.get_template(value)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/loaders.py", line 209, in get_source
+    raise TemplateNotFound(
+jinja2.exceptions.TemplateNotFound: 'bash orquestacion/pipeline.sh' not found in search path: '/opt/airflow/dags'
+2026-11-25T01:43:39.546849Z [error    ] Task failed with exception     [task] loc=task_runner.py:1676
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py", line 1573, in _run_task_and_map_outcome
+    if early_exit := _prepare(ti, log, context):
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py", line 197, in wrapper
+    return f(*inner_args, **inner_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py", line 1414, in _prepare
+    ti.render_templates(context=context, jinja_env=jinja_env)
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py", line 197, in wrapper
+    return f(*inner_args, **inner_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py", line 432, in render_templates
+    self.task.render_template_fields(context, jinja_env)
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/bases/operator.py", line 1652, in render_template_fields
+    self._do_render_template_fields(self, self.template_fields, context, jinja_env, set())
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/definitions/_internal/templater.py", line 189, in _do_render_template_fields
+    rendered_content = self.render_template(value, context, jinja_env, seen_oids)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/definitions/_internal/templater.py", line 257, in render_template
+    template = jinja_env.get_template(value)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/loaders.py", line 209, in get_source
+    raise TemplateNotFound(
+jinja2.exceptions.TemplateNotFound: 'bash orquestacion/pipeline.sh' not found in search path: '/opt/airflow/dags'
+2026-11-25T01:43:39.549080Z [info     ] ::group::Post Execute          [task] loc=task_runner.py:1677
+2026-11-25T01:43:39.580554Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a2105f-6f1e-7f16-b525-9f71d0f843a2 loc=task_instances.py:485 new_state=up_for_retry rows_affected=1 ti_id=01a2105e-f9a1-7428-9a9a-536fecd539de
+2026-11-25T01:43:39.594826Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2379
+2026-11-25T01:43:39.606593Z [info     ] [DAG TEST] end task task_id=pipeline_completo map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1563
+2026-11-25T01:43:39.623199Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:40.644803Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:41.663490Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:42.682077Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:43.699385Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:44.719947Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:45.736303Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:46.756256Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:47.773084Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:48.791589Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:49.811355Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:50.827862Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:51.851796Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:52.868452Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:53.885600Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:54.903796Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:55.920464Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:56.937773Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:57.955927Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:58.972988Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:43:59.993681Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:44:01.012443Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:44:02.034893Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:44:03.055119Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:44:04.073124Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:44:05.091400Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:44:06.108014Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:44:07.125285Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:44:08.148287Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:44:09.166655Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_servicio manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76ae-7a6a-ad4b-56d9a781dbaf>, <TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>, <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [up_for_retry] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:44:10.183980Z [info     ] [DAG TEST] starting task_id=pipeline_completo map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1501
+2026-11-25T01:44:10.184377Z [info     ] [DAG TEST] running task <TaskInstance: secop_pipeline.pipeline_completo manual__2026-11-25T01:42:35.633963+00:00 [TaskInstanceState.SCHEDULED] ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c> [airflow.sdk.definitions.dag] loc=dag.py:1504
+2026-11-25T01:44:10.212812Z [info     ] Task started                   [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a2105f-e6ce-765b-994e-4b14569463e5 hostname=5c58fbdd53f7 loc=task_instances.py:226 previous_state=queued ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c
+2026-11-25T01:44:10.215294Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a2105f-e6ce-765b-994e-4b14569463e5 loc=task_instances.py:254 rows_affected=1 ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c
+2026-11-25T01:44:10.230018Z [error    ] Exception rendering Jinja template for task 'pipeline_completo', field 'bash_command'. Template: 'bash orquestacion/pipeline.sh' [airflow.sdk.definitions._internal.templater] loc=templater.py:196
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/definitions/_internal/templater.py", line 189, in _do_render_template_fields
+    rendered_content = self.render_template(value, context, jinja_env, seen_oids)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/definitions/_internal/templater.py", line 257, in render_template
+    template = jinja_env.get_template(value)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/loaders.py", line 209, in get_source
+    raise TemplateNotFound(
+jinja2.exceptions.TemplateNotFound: 'bash orquestacion/pipeline.sh' not found in search path: '/opt/airflow/dags'
+2026-11-25T01:44:10.231082Z [error    ] Task failed with exception     [task] loc=task_runner.py:1676
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py", line 1573, in _run_task_and_map_outcome
+    if early_exit := _prepare(ti, log, context):
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py", line 197, in wrapper
+    return f(*inner_args, **inner_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py", line 1414, in _prepare
+    ti.render_templates(context=context, jinja_env=jinja_env)
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py", line 197, in wrapper
+    return f(*inner_args, **inner_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py", line 432, in render_templates
+    self.task.render_template_fields(context, jinja_env)
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/bases/operator.py", line 1652, in render_template_fields
+    self._do_render_template_fields(self, self.template_fields, context, jinja_env, set())
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/definitions/_internal/templater.py", line 189, in _do_render_template_fields
+    rendered_content = self.render_template(value, context, jinja_env, seen_oids)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/definitions/_internal/templater.py", line 257, in render_template
+    template = jinja_env.get_template(value)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/jinja2/loaders.py", line 209, in get_source
+    raise TemplateNotFound(
+jinja2.exceptions.TemplateNotFound: 'bash orquestacion/pipeline.sh' not found in search path: '/opt/airflow/dags'
+2026-11-25T01:44:10.232395Z [info     ] ::group::Post Execute          [task] loc=task_runner.py:1677
+2026-11-25T01:44:10.232983Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2379
+2026-11-25T01:44:10.259468Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a2105f-e6f9-7ad3-8251-88125ac8948c loc=task_instances.py:485 new_state=failed rows_affected=1 ti_id=01a2105f-6f39-7c61-a4a8-edc4431b6d4c
+2026-11-25T01:44:10.275501Z [info     ] [DAG TEST] end task task_id=pipeline_completo map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1563
+2026-11-25T01:44:10.293107Z [warning  ] No tasks to run. unrunnable tasks: {<TaskInstance: secop_pipeline.validar_tablero manual__2026-11-25T01:42:35.633963+00:00 [None] ti_id=01a2105e-76af-7c4c-853f-6c2cbb6dfcc5>} [airflow.sdk.definitions.dag] loc=dag.py:1424
+2026-11-25T01:44:11.315098Z [info     ] Marking run <DagRun secop_pipeline @ 2026-11-25 01:42:34.605338+00:00: manual__2026-11-25T01:42:35.633963+00:00, state:running, queued_at: None. run_type: manual> failed [airflow.models.dagrun.DagRun] loc=dagrun.py:1219
+2026-11-25T01:44:11.316469Z [info     ] DagRun Finished: dag_id=secop_pipeline, logical_date=2026-11-25 01:42:34.605338+00:00, run_id=manual__2026-11-25T01:42:35.633963+00:00, run_start_date=2026-11-25 01:42:34.605338+00:00, run_end_date=2026-11-25 01:44:11.315318+00:00, run_duration=96.70998, state=failed, run_type=manual, data_interval_start=2026-11-25 01:42:34.605338+00:00, data_interval_end=2026-11-25 01:42:34.605338+00:00, [airflow.models.dagrun.DagRun] loc=dagrun.py:1315
+DagRun failed
+

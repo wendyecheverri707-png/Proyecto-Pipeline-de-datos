@@ -1,0 +1,367 @@
+hiveserver2-1  | + : derby
+hiveserver2-1  | + SKIP_SCHEMA_INIT=false
+hiveserver2-1  | + [[ '' = \t\r\u\e ]]
+hiveserver2-1  | + VERBOSE_MODE=
+hiveserver2-1  | + export HIVE_CONF_DIR=/opt/hive/conf
+hiveserver2-1  | + HIVE_CONF_DIR=/opt/hive/conf
+hiveserver2-1  | + '[' -d '' ']'
+hiveserver2-1  | + export 'HADOOP_CLIENT_OPTS= -Xmx1G -Dhive.server2.enable.doAs=false'
+hiveserver2-1  | + HADOOP_CLIENT_OPTS=' -Xmx1G -Dhive.server2.enable.doAs=false'
+hiveserver2-1  | + [[ false == \f\a\l\s\e ]]
+hiveserver2-1  | + initialize_hive
+hiveserver2-1  | + COMMAND=-initOrUpgradeSchema
+hiveserver2-1  | ++ echo 4.0.1
+hiveserver2-1  | ++ cut -d . -f1
+hiveserver2-1  | + '[' 4 -lt 4 ']'
+hiveserver2-1  | + /opt/hive/bin/schematool -dbType derby -initOrUpgradeSchema
+hiveserver2-1  | SLF4J: Class path contains multiple SLF4J bindings.
+hiveserver2-1  | SLF4J: Found binding in [jar:file:/opt/hive/lib/log4j-slf4j-impl-2.18.0.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+hiveserver2-1  | SLF4J: Found binding in [jar:file:/opt/hadoop/share/hadoop/common/lib/slf4j-reload4j-1.7.36.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+hiveserver2-1  | SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+hiveserver2-1  | SLF4J: Actual binding is of type [org.apache.logging.slf4j.Log4jLoggerFactory]
+hiveserver2-1  | Metastore connection URL:	 jdbc:derby:;databaseName=metastore_db;create=true
+hiveserver2-1  | Metastore connection Driver :	 org.apache.derby.jdbc.EmbeddedDriver
+hiveserver2-1  | Metastore connection User:	 APP
+hiveserver2-1  | Initializing the schema to: 4.0.0
+hiveserver2-1  | Metastore connection URL:	 jdbc:derby:;databaseName=metastore_db;create=true
+hiveserver2-1  | Metastore connection Driver :	 org.apache.derby.jdbc.EmbeddedDriver
+hiveserver2-1  | Metastore connection User:	 APP
+hiveserver2-1  | Starting metastore schema initialization to 4.0.0
+hiveserver2-1  | Initialization script hive-schema-4.0.0.derby.sql
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | 
+hiveserver2-1  | Initialization script completed
+hiveserver2-1  | + '[' 0 -eq 0 ']'
+hiveserver2-1  | + echo 'Initialized schema successfully..'
+hiveserver2-1  | + '[' hiveserver2 == hiveserver2 ']'
+hiveserver2-1  | + export 'HADOOP_CLASSPATH=/opt/tez/*:/opt/tez/lib/*:'
+hiveserver2-1  | + HADOOP_CLASSPATH='/opt/tez/*:/opt/tez/lib/*:'
+hiveserver2-1  | + exec /opt/hive/bin/hive --skiphadoopversion --skiphbasecp --service hiveserver2
+hiveserver2-1  | Initialized schema successfully..
+hiveserver2-1  | SLF4J: Class path contains multiple SLF4J bindings.
+hiveserver2-1  | SLF4J: Found binding in [jar:file:/opt/hive/lib/log4j-slf4j-impl-2.18.0.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+hiveserver2-1  | SLF4J: Found binding in [jar:file:/opt/tez/lib/slf4j-reload4j-1.7.36.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+hiveserver2-1  | SLF4J: Found binding in [jar:file:/opt/hadoop/share/hadoop/common/lib/slf4j-reload4j-1.7.36.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+hiveserver2-1  | SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+hiveserver2-1  | SLF4J: Actual binding is of type [org.apache.logging.slf4j.Log4jLoggerFactory]
+hiveserver2-1  | 2026-11-25 01:26:51: Starting HiveServer2
+hiveserver2-1  | SLF4J: Class path contains multiple SLF4J bindings.
+hiveserver2-1  | SLF4J: Found binding in [jar:file:/opt/hive/lib/log4j-slf4j-impl-2.18.0.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+hiveserver2-1  | SLF4J: Found binding in [jar:file:/opt/tez/lib/slf4j-reload4j-1.7.36.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+hiveserver2-1  | SLF4J: Found binding in [jar:file:/opt/hadoop/share/hadoop/common/lib/slf4j-reload4j-1.7.36.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+hiveserver2-1  | SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+hiveserver2-1  | SLF4J: Actual binding is of type [org.apache.logging.slf4j.Log4jLoggerFactory]
+hiveserver2-1  | Hive Session ID = 443db3ac-c5ed-4920-86fc-4412af7f19f4
+hiveserver2-1  | Hive Session ID = 0e910592-a5ce-4285-b956-fedc2dc1d612
+hiveserver2-1  | No Stats for secop@contratos, Columns: departamento, valor_contrato
+hiveserver2-1  | Query ID = hive_20261125013245_3ffe2b09-fdc3-4ebf-acb9-c51bc2afa004
+hiveserver2-1  | Total jobs = 1
+hiveserver2-1  | Launching Job 1 out of 1
+hiveserver2-1  | 2026-11-25 01:32:52 Running Dag: dag_1795570370249_0001_1
+hiveserver2-1  | 2026-11-25 01:32:52 Running Dag: dag_1795570370249_0001_1
+hiveserver2-1  | Status: Running (Executing on YARN cluster with App id application_1795570370249_0001)
+hiveserver2-1  | 
+hiveserver2-1  | 2026-11-25 01:32:54 Starting to run new task attempt: attempt_1795570370249_0001_1_00_000000_0
+hiveserver2-1  | 2026-11-25 01:32:54 Starting to run new task attempt: attempt_1795570370249_0001_1_00_000000_0
+hiveserver2-1  | 2026-11-25 01:32:56 Completed running task attempt: attempt_1795570370249_0001_1_00_000000_0
+hiveserver2-1  | 2026-11-25 01:32:56 Completed running task attempt: attempt_1795570370249_0001_1_00_000000_0
+hiveserver2-1  | 2026-11-25 01:32:56 Starting to run new task attempt: attempt_1795570370249_0001_1_01_000000_0
+hiveserver2-1  | 2026-11-25 01:32:56 Starting to run new task attempt: attempt_1795570370249_0001_1_01_000000_0
+hiveserver2-1  | 2026-11-25 01:32:56 Completed running task attempt: attempt_1795570370249_0001_1_01_000000_0
+hiveserver2-1  | 2026-11-25 01:32:56 Completed running task attempt: attempt_1795570370249_0001_1_01_000000_0
+hiveserver2-1  | 2026-11-25 01:32:57 Starting to run new task attempt: attempt_1795570370249_0001_1_02_000000_0
+hiveserver2-1  | 2026-11-25 01:32:57 Starting to run new task attempt: attempt_1795570370249_0001_1_02_000000_0
+hiveserver2-1  | 2026-11-25 01:32:57 Completed running task attempt: attempt_1795570370249_0001_1_02_000000_0
+hiveserver2-1  | 2026-11-25 01:32:57 Completed running task attempt: attempt_1795570370249_0001_1_02_000000_0
+hiveserver2-1  | 2026-11-25 01:32:57 Completed Dag: dag_1795570370249_0001_1
+hiveserver2-1  | 2026-11-25 01:32:57 Completed Dag: dag_1795570370249_0001_1
+hiveserver2-1  | + : derby
+hiveserver2-1  | + SKIP_SCHEMA_INIT=false
+hiveserver2-1  | + [[ '' = \t\r\u\e ]]
+hiveserver2-1  | + VERBOSE_MODE=
+hiveserver2-1  | + export HIVE_CONF_DIR=/opt/hive/conf
+hiveserver2-1  | + HIVE_CONF_DIR=/opt/hive/conf
+hiveserver2-1  | + '[' -d '' ']'
+hiveserver2-1  | + export 'HADOOP_CLIENT_OPTS= -Xmx1G -Dhive.server2.enable.doAs=false'
+hiveserver2-1  | + HADOOP_CLIENT_OPTS=' -Xmx1G -Dhive.server2.enable.doAs=false'
+hiveserver2-1  | + [[ false == \f\a\l\s\e ]]
+hiveserver2-1  | + initialize_hive
+hiveserver2-1  | + COMMAND=-initOrUpgradeSchema
+hiveserver2-1  | ++ echo 4.0.1
+hiveserver2-1  | ++ cut -d . -f1
+hiveserver2-1  | + '[' 4 -lt 4 ']'
+hiveserver2-1  | + /opt/hive/bin/schematool -dbType derby -initOrUpgradeSchema
+hiveserver2-1  | SLF4J: Class path contains multiple SLF4J bindings.
+hiveserver2-1  | SLF4J: Found binding in [jar:file:/opt/hive/lib/log4j-slf4j-impl-2.18.0.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+hiveserver2-1  | SLF4J: Found binding in [jar:file:/opt/hadoop/share/hadoop/common/lib/slf4j-reload4j-1.7.36.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+hiveserver2-1  | SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+hiveserver2-1  | SLF4J: Actual binding is of type [org.apache.logging.slf4j.Log4jLoggerFactory]
+hiveserver2-1  | Metastore connection URL:	 jdbc:derby:;databaseName=metastore_db;create=true
+hiveserver2-1  | Metastore connection Driver :	 org.apache.derby.jdbc.EmbeddedDriver
+hiveserver2-1  | Metastore connection User:	 APP
+hiveserver2-1  | Upgrading from the version 4.0.0
+hiveserver2-1  | No schema upgrade required from version 4.0.0
+hiveserver2-1  | Initialized schema successfully..
+hiveserver2-1  | + '[' 0 -eq 0 ']'
+hiveserver2-1  | + echo 'Initialized schema successfully..'
+hiveserver2-1  | + '[' hiveserver2 == hiveserver2 ']'
+hiveserver2-1  | + export 'HADOOP_CLASSPATH=/opt/tez/*:/opt/tez/lib/*:'
+hiveserver2-1  | + HADOOP_CLASSPATH='/opt/tez/*:/opt/tez/lib/*:'
+hiveserver2-1  | + exec /opt/hive/bin/hive --skiphadoopversion --skiphbasecp --service hiveserver2
+hiveserver2-1  | SLF4J: Class path contains multiple SLF4J bindings.
+hiveserver2-1  | SLF4J: Found binding in [jar:file:/opt/hive/lib/log4j-slf4j-impl-2.18.0.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+hiveserver2-1  | SLF4J: Found binding in [jar:file:/opt/tez/lib/slf4j-reload4j-1.7.36.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+hiveserver2-1  | SLF4J: Found binding in [jar:file:/opt/hadoop/share/hadoop/common/lib/slf4j-reload4j-1.7.36.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+hiveserver2-1  | SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+hiveserver2-1  | SLF4J: Actual binding is of type [org.apache.logging.slf4j.Log4jLoggerFactory]
+hiveserver2-1  | HiveServer2 running as process 7.  Stop it first.
+hiveserver2-1  |   PID TTY      STAT   TIME COMMAND
+hiveserver2-1  |     7 ?        S      0:00 bash /opt/hive/bin/hive --skiphadoopversion --skiphbasecp --service hiveserver2

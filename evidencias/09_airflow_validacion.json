@@ -1,0 +1,48 @@
+{
+  "modo": "airflow dags test: tareas reales Docker, sin scheduler de producción",
+  "dag_run_id": "manual__2026-11-25T01:46:47.299099+00:00",
+  "estado": "success",
+  "inicio": "2026-11-25 01:46:46.865940+00:00",
+  "fin": "2026-11-25 01:59:23.259495+00:00",
+  "tareas": [
+    {
+      "task_id": "pipeline_completo",
+      "estado": "success",
+      "intento": 1,
+      "reintentos_max": 2,
+      "inicio": "2026-11-25 01:46:53.047702+00:00",
+      "fin": "2026-11-25 01:59:07.803152+00:00"
+    },
+    {
+      "task_id": "validar_servicio",
+      "estado": "success",
+      "intento": 1,
+      "reintentos_max": 2,
+      "inicio": "2026-11-25 01:59:08.451171+00:00",
+      "fin": "2026-11-25 01:59:11.398590+00:00"
+    },
+    {
+      "task_id": "validar_tablero",
+      "estado": "success",
+      "intento": 1,
+      "reintentos_max": 2,
+      "inicio": "2026-11-25 01:59:11.660231+00:00",
+      "fin": "2026-11-25 01:59:23.126609+00:00"
+    }
+  ],
+  "historial_conservado": {
+    "failed": 1,
+    "success": 1
+  },
+  "core_run_id": "20261124T204917-3781bca39c",
+  "validaciones": {
+    "dag_success": true,
+    "tres_tareas_success": true,
+    "dependencias_en_orden": true,
+    "reintentos_configurados": true,
+    "indicadores_persisten": true,
+    "checkpoint_sin_reprocesar": true,
+    "speed_estable": true
+  },
+  "pass": true
+}

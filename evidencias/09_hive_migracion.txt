@@ -1,0 +1,4 @@
+Archivos: 334
+SHA inventario origen: 142720347b1c0acd2811d585f5d77e64262b2b8f65934a92118ba036f2b9c431
+SHA inventario destino: 142720347b1c0acd2811d585f5d77e64262b2b8f65934a92118ba036f2b9c431
+Copia exacta: PASS

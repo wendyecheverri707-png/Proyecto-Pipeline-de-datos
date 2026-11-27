@@ -1,0 +1,42 @@
+Configured Capacity: 62671097856 (58.37 GB)
+Present Capacity: 37620727808 (35.04 GB)
+DFS Remaining: 37200896000 (34.65 GB)
+DFS Used: 419831808 (400.38 MB)
+DFS Used%: 1.12%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (1):
+
+Name: 172.22.0.6:9866 (observatorio-secop-datanode-1.observatorio-secop_default)
+Hostname: datanode
+Decommission Status : Normal
+Configured Capacity: 62671097856 (58.37 GB)
+DFS Used: 419831808 (400.38 MB)
+Non DFS Used: 21833654272 (20.33 GB)
+DFS Remaining: 37200896000 (34.65 GB)
+DFS Used%: 0.67%
+DFS Remaining%: 59.36%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Wed Nov 25 01:49:09 UTC 2026
+Last Block Report: Wed Nov 25 01:47:52 UTC 2026
+Num of Blocks: 247
+
+

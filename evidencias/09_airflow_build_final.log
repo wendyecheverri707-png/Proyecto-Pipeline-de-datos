@@ -1,0 +1,57 @@
+ Image secop-airflow:3.3.2 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 569B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 446B 0.0s done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/docker:28-cli
+#3 ...
+
+#4 [internal] load metadata for docker.io/apache/airflow:3.3.2-python3.12
+#4 DONE 1.2s
+
+#3 [internal] load metadata for docker.io/library/docker:28-cli
+#3 DONE 1.3s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 2B done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 524B 0.0s done
+#6 DONE 0.0s
+
+#7 [stage-1 1/4] FROM docker.io/apache/airflow:3.3.2-python3.12@sha256:9df9c8be4096b9cc626bd7cb1f2b8c712eef66c59c615f8c7e6200871ca10bd1
+#7 resolve docker.io/apache/airflow:3.3.2-python3.12@sha256:9df9c8be4096b9cc626bd7cb1f2b8c712eef66c59c615f8c7e6200871ca10bd1 0.0s done
+#7 DONE 0.0s
+
+#8 [dockercli 1/1] FROM docker.io/library/docker:28-cli@sha256:625d9431a9f54c5a2bc90f24f0e1c3d55b1349fd857dd85035f98c2c9acbdd4d
+#8 resolve docker.io/library/docker:28-cli@sha256:625d9431a9f54c5a2bc90f24f0e1c3d55b1349fd857dd85035f98c2c9acbdd4d 0.0s done
+#8 DONE 0.0s
+
+#9 [stage-1 2/4] COPY --from=dockercli /usr/local/bin/docker /usr/local/bin/docker
+#9 CACHED
+
+#10 [stage-1 3/4] COPY --from=dockercli /usr/local/libexec/docker/cli-plugins/docker-compose /usr/local/libexec/docker/cli-plugins/docker-compose
+#10 CACHED
+
+#11 [stage-1 4/4] COPY --chown=airflow:root crear_bd.py ejecutar.sh /opt/airflow/
+#11 DONE 0.1s
+
+#12 exporting to image
+#12 exporting layers 0.1s done
+#12 exporting manifest sha256:1aa07740edee42da176eed9fa8f77f65a6078f94ccc9e1bd9580268ff29ec2a6 0.0s done
+#12 exporting config sha256:9eed599c7bb95e14185a9959cc980b28774d179e25a2b4fdf17deb0dba0e0968 done
+#12 exporting attestation manifest sha256:58b9a715c9a2b310d2ee79384a07aa8e6af541ef915dc7bdb5bd63aa4c10aec9 0.0s done
+#12 exporting manifest list sha256:0afa84538acdcf8e47c6eb5b2ca349c4b7c3b02accb6bb81fb91ef0ca9aabb7a
+#12 exporting manifest list sha256:0afa84538acdcf8e47c6eb5b2ca349c4b7c3b02accb6bb81fb91ef0ca9aabb7a done
+#12 naming to docker.io/library/secop-airflow:3.3.2 0.0s done
+#12 unpacking to docker.io/library/secop-airflow:3.3.2 0.0s done
+#12 DONE 0.2s
+
+#13 resolving provenance for metadata file
+#13 DONE 0.1s
+ Image secop-airflow:3.3.2 Built 

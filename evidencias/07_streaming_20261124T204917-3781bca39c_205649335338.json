@@ -1,0 +1,98 @@
+{
+  "antes": {
+    "ventanas": 34,
+    "eventos": 45597,
+    "micro_lotes": 3
+  },
+  "despues": {
+    "ventanas": 34,
+    "eventos": 45597,
+    "micro_lotes": 3
+  },
+  "kafka_dedup": {
+    "input_rows": 0,
+    "progreso": [
+      {
+        "id": "b12e89c3-6953-466b-b383-aa267c87217a",
+        "runId": "72c3baa7-8cc0-4c55-98c6-29838c3fb4d4",
+        "name": null,
+        "timestamp": "2026-11-25T01:56:43.592Z",
+        "batchId": 3,
+        "batchDuration": 3007,
+        "durationMs": {
+          "latestOffset": 2974,
+          "triggerExecution": 3002
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "KafkaV2[Subscribe[secop.contracts.raw]]",
+            "startOffset": "{'secop.contracts.raw': {'0': 30538, '1': 30538, '2': 30118}}",
+            "endOffset": "{'secop.contracts.raw': {'0': 30538, '1': 30538, '2': 30118}}",
+            "latestOffset": "{'secop.contracts.raw': {'0': 30538, '1': 30538, '2': 30118}}",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {
+              "avgOffsetsBehindLatest": "0.0",
+              "maxOffsetsBehindLatest": "0",
+              "minOffsetsBehindLatest": "0"
+            }
+          }
+        ],
+        "sink": {
+          "description": "FileSink[hdfs://namenode:8020/datalake/streaming/eventos_unicos]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      }
+    ]
+  },
+  "ventanas": {
+    "input_rows": 0,
+    "progreso": [
+      {
+        "id": "c1447ba1-6fe1-448f-9489-dca17ff0532e",
+        "runId": "b340cd84-ec60-44bc-86bf-bce5c1bd26c3",
+        "name": null,
+        "timestamp": "2026-11-25T01:56:49.193Z",
+        "batchId": 3,
+        "batchDuration": 39,
+        "durationMs": {
+          "latestOffset": 13,
+          "triggerExecution": 38
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[hdfs://namenode:8020/datalake/streaming/eventos_unicos]",
+            "startOffset": "{'logOffset': 1}",
+            "endOffset": "{'logOffset': 1}",
+            "latestOffset": "None",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "ForeachBatchSink",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      }
+    ]
+  },
+  "checkpoint": "/datalake/checkpoints/secop-windows-v1",
+  "modo": "availableNow"
+}

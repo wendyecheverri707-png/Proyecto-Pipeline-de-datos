@@ -1,0 +1,34 @@
+{
+  "validaciones": {
+    "sin_excepciones": true,
+    "sin_error_consulta": true,
+    "tarjetas": true,
+    "graficos": true,
+    "streaming_visible": true,
+    "html_graficos": true,
+    "html_fuente": true,
+    "html_sin_script_externo": true
+  },
+  "metricas": [
+    {
+      "etiqueta": "Contratos",
+      "valor": "45.597"
+    },
+    {
+      "etiqueta": "Valor contractual",
+      "valor": "$ 6.327.184.193.899 COP"
+    },
+    {
+      "etiqueta": "Valor promedio",
+      "valor": "$ 138.763.168 COP"
+    },
+    {
+      "etiqueta": "Categorías geográficas",
+      "valor": "34"
+    }
+  ],
+  "graficos": 4,
+  "html_bytes": 4804239,
+  "revision_visual": "PENDIENTE: host de navegador CUA no disponible; verificación funcional con AppTest",
+  "pass": true
+}

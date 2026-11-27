@@ -1,0 +1,6 @@
+ Container observatorio-secop-kafka-1 Stopping 
+ Container observatorio-secop-datanode-1 Stopping 
+ Container observatorio-secop-datanode-1 Stopped 
+ Container observatorio-secop-namenode-1 Stopping 
+ Container observatorio-secop-namenode-1 Stopped 
+ Container observatorio-secop-kafka-1 Stopped 

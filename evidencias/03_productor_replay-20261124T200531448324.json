@@ -1,0 +1,9 @@
+{
+  "topic": "secop.contracts.raw",
+  "particiones": {
+    "2": 15059,
+    "0": 15269,
+    "1": 15269
+  },
+  "total": 45597
+}

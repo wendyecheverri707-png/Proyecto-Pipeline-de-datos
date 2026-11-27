@@ -1,0 +1,11 @@
+time="2026-11-24T21:21:45-05:00" level=warning msg="volume \"observatorio-secop_hive-meta\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+ Container observatorio-secop-namenode-1 Recreate 
+ Container observatorio-secop-namenode-1 Recreated 
+ Container observatorio-secop-hiveserver2-1 Recreate 
+ Container observatorio-secop-hiveserver2-1 Recreated 
+ Container observatorio-secop-namenode-1 Starting 
+ Container observatorio-secop-namenode-1 Started 
+ Container observatorio-secop-namenode-1 Waiting 
+ Container observatorio-secop-namenode-1 Healthy 
+ Container observatorio-secop-hiveserver2-1 Starting 
+ Container observatorio-secop-hiveserver2-1 Started 

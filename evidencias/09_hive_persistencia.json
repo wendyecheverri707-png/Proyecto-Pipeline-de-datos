@@ -1,0 +1,10 @@
+{
+  "validaciones": {
+    "conteo": true,
+    "valor": true,
+    "migracion_exacta": true
+  },
+  "contratos": 45597,
+  "valor_total": "6327184193899.17",
+  "pass": true
+}

@@ -1,0 +1,18 @@
+{
+  "run_id": "20261124T195705-771db73e21",
+  "filas_jsonl": 0,
+  "ids_unicos": 0,
+  "eventos_unicos": 0,
+  "archivos": 0,
+  "validaciones": {
+    "sobres_completos": true,
+    "huellas_integras": true,
+    "id_payload": true,
+    "particion_fecha": true,
+    "conteo_archivos": true,
+    "reconciliacion_api": true,
+    "eventos_unicos_lote": true,
+    "ids_unicos_lote": true
+  },
+  "pass": true
+}

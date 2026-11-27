@@ -1,0 +1,11 @@
+{
+  "raw_jsonl_bytes": 198744970,
+  "parquet_bytes": 3941751,
+  "ratio_raw_parquet": 50.420478107318296,
+  "filas_curadas": 45597,
+  "particiones": [
+    "year",
+    "month"
+  ],
+  "nota": "Comparación de almacenamiento; incluye diferencias de columnas y deduplicación, no solo compresión."
+}

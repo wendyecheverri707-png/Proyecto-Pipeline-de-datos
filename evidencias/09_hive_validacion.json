@@ -1,0 +1,11 @@
+{
+  "validaciones": {
+    "consulta_15_filas": true,
+    "coincide_postgres": true,
+    "tabla_externa": true,
+    "sobre_curada": true,
+    "parquet": true
+  },
+  "filas": 15,
+  "pass": true
+}

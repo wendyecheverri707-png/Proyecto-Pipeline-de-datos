@@ -1,0 +1,24 @@
+{
+  "validaciones": {
+    "solo_readme_markdown": true,
+    "sin_agentes_sustentacion": true,
+    "sin_estado_privado": true,
+    "sin_raw_completo": true,
+    "snapshot_servicio_real": true,
+    "dashboard_validado": true,
+    "compose_independiente": true,
+    "atribucion_conservada": true,
+    "html_autonomo": true,
+    "ejecucion_fresca_sin_ruta_raw_fija": true,
+    "sin_patrones_credenciales": true,
+    "muestra_minimizada": true
+  },
+  "pruebas": {
+    "locales": "9 PASS, 1 integración Spark omitida localmente; ejecuciones reales de Spark conservadas en evidencias",
+    "restauracion_postgres": "45597 contratos, valor_total=6327184193899.17, 2382 filas de semaforo_dimension, base temporal aislada",
+    "apptest": "4 indicadores, 4 gráficos, interacción diaria y conciliación de servicio PASS contra snapshot restaurado"
+  },
+  "hallazgos_credenciales": [],
+  "alcance": "Copia y carga de agregados verificadas; no se reejecutó ingesta API, Kafka, HDFS o Spark durante el empaquetado. Evidencias históricas conservadas.",
+  "pass": true
+}

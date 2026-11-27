@@ -1,0 +1,9 @@
+{
+  "observado_utc": "2026-11-25T01:00:20.994963+00:00",
+  "bloqueo_concurrente": true,
+  "huellas_confirmadas": 45597,
+  "configuracion": {
+    "start_date": "2026-11-01",
+    "watermark": "2026-11-24"
+  }
+}

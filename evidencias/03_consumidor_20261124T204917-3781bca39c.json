@@ -1,0 +1,11 @@
+{
+  "grupo": "secop-hdfs-consumer",
+  "mensajes": 0,
+  "por_particion": {},
+  "offsets_finales": {
+    "0": 30538,
+    "1": 30538,
+    "2": 30118
+  },
+  "archivos_hdfs": []
+}

@@ -1,0 +1,48 @@
+ Image secop-hadoop:3.4.1 Building 
+ Image secop-hive:4.0.1 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.03kB done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 358B 0.0s done
+#2 DONE 0.1s
+
+#3 [internal] load metadata for docker.io/apache/hive:4.0.1
+#3 DONE 0.1s
+
+#4 [internal] load .dockerignore
+#4 transferring context:
+#4 transferring context: 2B done
+#4 DONE 0.2s
+
+#5 [internal] load build context
+#5 transferring context: 397B 0.0s done
+#5 DONE 0.1s
+
+#6 [1/3] FROM docker.io/apache/hive:4.0.1@sha256:5194161ef50b80875f937dff04936df047cbe894e9727ab8f0606349345b1bd3
+#6 resolve docker.io/apache/hive:4.0.1@sha256:5194161ef50b80875f937dff04936df047cbe894e9727ab8f0606349345b1bd3 0.1s done
+#6 DONE 0.8s
+
+#7 [2/3] RUN mkdir -p /opt/hive/metastore_db /home/hive/.beeline && chown -R hive /opt/hive/metastore_db /home/hive
+#7 DONE 1.8s
+
+#8 [3/3] COPY --chown=hive iniciar.sh /opt/hive/iniciar.sh
+#8 DONE 0.1s
+
+#9 exporting to image
+#9 exporting layers
+#9 exporting layers 0.3s done
+#9 exporting manifest sha256:0ab71df23705ae2a75d25d0047b318c7d14959838990c90420380374aa8b9a8d 0.0s done
+#9 exporting config sha256:df4078eb47b960ed840664264eebd65bb74e087db7c0f23f9b498361f3060d1a 0.0s done
+#9 exporting attestation manifest sha256:2379fcbb632f4f00d5c3e7a1ee2269fae750d65972a5983cf9b8b7991e6331c3 0.1s done
+#9 exporting manifest list sha256:6bce6ee8eaeb39c6a0273372e9b9bf4f732df131f36823d8eaf67d1c1c22683c
+#9 exporting manifest list sha256:6bce6ee8eaeb39c6a0273372e9b9bf4f732df131f36823d8eaf67d1c1c22683c 0.0s done
+#9 naming to docker.io/library/secop-hive:4.0.1 done
+#9 unpacking to docker.io/library/secop-hive:4.0.1
+#9 unpacking to docker.io/library/secop-hive:4.0.1 0.3s done
+#9 DONE 1.1s
+
+#10 resolving provenance for metadata file
+#10 DONE 0.1s
+ Image secop-hive:4.0.1 Built 

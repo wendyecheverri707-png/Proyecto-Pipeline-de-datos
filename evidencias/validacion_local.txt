@@ -1,0 +1,9 @@
+Validación local de la base de código (sin Docker ni API).
+Comando: python3 -m unittest discover -s tests -v
+Resultado observado: 5 tests ejecutados, OK.
+- test_department
+- test_fingerprint_change
+- test_fingerprint_order
+- test_mapreduce
+- test_payload_untouched
+No equivale a una prueba distribuida de integración.

@@ -1,0 +1,12 @@
+{
+  "archivos_inspeccionados": 165,
+  "hallazgos_sin_valores": [],
+  "validaciones": {
+    "sin_patrones_secretos": true,
+    "env_no_versionado": true,
+    "sin_raw_versionado": true,
+    "sin_sqlite_versionado": true
+  },
+  "alcance": "Patrones de credenciales comunes y exclusión de RAW/estado; no es garantía exhaustiva de privacidad.",
+  "pass": true
+}

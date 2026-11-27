@@ -1,0 +1,75 @@
+ Container observatorio-secop-kafka-1 Running 
+ Container observatorio-secop-postgres-1 Running 
+ Container observatorio-secop-namenode-1 Running 
+ Container observatorio-secop-datanode-1 Running 
+ Container observatorio-secop-kafka-1 Waiting 
+ Container observatorio-secop-namenode-1 Waiting 
+ Container observatorio-secop-datanode-1 Waiting 
+ Container observatorio-secop-postgres-1 Waiting 
+ Container observatorio-secop-postgres-1 Healthy 
+ Container observatorio-secop-kafka-1 Healthy 
+ Container observatorio-secop-namenode-1 Healthy 
+ Container observatorio-secop-datanode-1 Healthy 
+Live datanodes (1):
+Infraestructura verificada; iniciando ingesta
+ Container observatorio-secop-spark-run-6579b5b675b4 Creating 
+ Container observatorio-secop-spark-run-6579b5b675b4 Created 
+API: 5000/45597, nuevos: 5000
+API: 10000/45597, nuevos: 10000
+API: 15000/45597, nuevos: 15000
+API: 20000/45597, nuevos: 20000
+API: 25000/45597, nuevos: 25000
+API: 30000/45597, nuevos: 30000
+API: 35000/45597, nuevos: 35000
+API: 40000/45597, nuevos: 40000
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/dist-packages/urllib3/response.py", line 929, in _error_catcher
+    yield
+  File "/usr/local/lib/python3.10/dist-packages/urllib3/response.py", line 1463, in read_chunked
+    chunk = self._handle_chunk(amt)
+  File "/usr/local/lib/python3.10/dist-packages/urllib3/response.py", line 1402, in _handle_chunk
+    returned_chunk = self._fp._safe_read(self.chunk_left)  # type: ignore[union-attr]
+  File "/usr/lib/python3.10/http/client.py", line 641, in _safe_read
+    raise IncompleteRead(data, amt - len(data))
+http.client.IncompleteRead: IncompleteRead(5827 bytes read, 317 more expected)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/dist-packages/requests/models.py", line 820, in generate
+    yield from self.raw.stream(chunk_size, decode_content=True)
+  File "/usr/local/lib/python3.10/dist-packages/urllib3/response.py", line 1284, in stream
+    yield from self.read_chunked(amt, decode_content=decode_content)
+  File "/usr/local/lib/python3.10/dist-packages/urllib3/response.py", line 1436, in read_chunked
+    with self._error_catcher():
+  File "/usr/lib/python3.10/contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.10/dist-packages/urllib3/response.py", line 952, in _error_catcher
+    raise ProtocolError(f"Connection broken: {e!r}", e) from e
+urllib3.exceptions.ProtocolError: ('Connection broken: IncompleteRead(5827 bytes read, 317 more expected)', IncompleteRead(5827 bytes read, 317 more expected))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/proyecto/ingesta/extraer.py", line 143, in <module>
+    import sys
+  File "/proyecto/ingesta/extraer.py", line 90, in extract
+    while True:
+  File "/proyecto/ingesta/extraer.py", line 43, in fetch
+    print('HTTP GET', url, 'consulta paginada' if params and '$offset' in params else 'metadatos/conteo', flush=True)
+  File "/usr/local/lib/python3.10/dist-packages/requests/sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/requests/sessions.py", line 746, in send
+    r.content
+  File "/usr/local/lib/python3.10/dist-packages/requests/models.py", line 902, in content
+    self._content = b"".join(self.iter_content(CONTENT_CHUNK_SIZE)) or b""
+  File "/usr/local/lib/python3.10/dist-packages/requests/models.py", line 822, in generate
+    raise ChunkedEncodingError(e)
+requests.exceptions.ChunkedEncodingError: ('Connection broken: IncompleteRead(5827 bytes read, 317 more expected)', IncompleteRead(5827 bytes read, 317 more expected))
+

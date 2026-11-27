@@ -1,0 +1,41 @@
+{
+  "antes": {
+    "id": "1",
+    "contratos": "45597",
+    "valor_total": "6327184193899.17",
+    "valor_promedio": "138763168.50",
+    "departamentos": "34",
+    "fecha_corte": "2026-11-24",
+    "inicio_cohorte": "2026-11-01",
+    "run_id": "20261124T194914-96080486ae"
+  },
+  "despues": {
+    "id": "1",
+    "contratos": "45597",
+    "valor_total": "6327184193899.17",
+    "valor_promedio": "138763168.50",
+    "departamentos": "34",
+    "fecha_corte": "2026-11-24",
+    "inicio_cohorte": "2026-11-01",
+    "run_id": "20261124T195705-771db73e21"
+  },
+  "nuevos_segunda_corrida": 0,
+  "indicadores_iguales": true,
+  "sin_duplicados_curada": true,
+  "streaming_sin_reprocesar": true,
+  "streaming": {
+    "antes": {
+      "ventanas": 34,
+      "eventos": 45597,
+      "micro_lotes": 2
+    },
+    "despues": {
+      "ventanas": 34,
+      "eventos": 45597,
+      "micro_lotes": 2
+    },
+    "input_kafka": 0,
+    "input_parquet": 0
+  },
+  "pass": true
+}
